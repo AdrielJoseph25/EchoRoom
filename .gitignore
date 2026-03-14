@@ -1,0 +1,15 @@
+cd ~/Desktop/EchoRoom
+cat > .gitignore << EOF
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+backend/echoroom.db
+
+# Environment variables (NEVER upload this!)
+.env
+
+# Node
+frontend/node_modules/
+frontend/dist/
+EOF
