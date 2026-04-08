@@ -32,6 +32,7 @@ EchoRoom is a real-time AI debate platform where you argue any topic and the AI 
 ---
 
 ## 📁 Project Structure
+'''
 EchoRoom/
 ├── backend/
 │   ├── main.py        # FastAPI routes
@@ -48,6 +49,7 @@ EchoRoom/
 │           ├── MessageBubble.jsx
 │           └── ScorePanel.jsx
 └── .env               # API keys (not uploaded)
+'''
 ---
 
 ## 🚀 Getting Started
