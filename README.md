@@ -139,7 +139,7 @@ Then open your browser at `http://localhost:5173`
 
 ## 👩‍💻 Author
 
-Built by **Vratika Sahota**
+Built by **ADRIEL JOSEPH**
 
 ---
 
